@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LEEWARD — Powering a Greener Tomorrow</title>
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('leeward-theme');
+          var theme =
+            saved === 'dark' || saved === 'light'
+              ? saved
+              : window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+              ? 'dark'
+              : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/motion.css" />
+  </head>
+  <body>
+    <div id="root">
+      <noscript>
+        <img
+          src="/assets/hero-slide-fallback.png"
+          alt="Home with rooftop solar panels and a wind turbine"
+          style="position: fixed; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center;"
+        />
+      </noscript>
+    </div>
+    <script type="module" src="/src/main.jsx"></script>
+    <script src="/motion.js" defer></script>
+  </body>
+</html>

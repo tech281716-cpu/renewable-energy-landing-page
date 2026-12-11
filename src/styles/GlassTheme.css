@@ -1,0 +1,455 @@
+.leeward-app {
+  background: transparent;
+}
+
+.leeward-app .glass {
+  border: 1px solid var(--glass-border);
+  border-radius: var(--panel-radius);
+  background-color: var(--glass-fill);
+  box-shadow: var(--glass-shadow), var(--glass-highlight);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+}
+
+.leeward-app .glass.glass--inner {
+  border-radius: var(--inner-radius);
+  background-color: var(--glass-inner-fill);
+  box-shadow: var(--glass-highlight);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+.leeward-app .glass.glass--pill {
+  border-radius: var(--pill-radius);
+}
+
+.leeward-app .glossy-card.glass:not(.contact-modal):hover,
+.leeward-app .trending-product-card.glass:hover {
+  border-color: var(--glass-hover-border);
+  box-shadow: var(--glass-shadow-hover), var(--glass-highlight);
+  transform: translateY(-3px);
+}
+
+.leeward-app .trending-products-section {
+  --prod-forest: var(--theme-heading);
+  --prod-emerald: var(--theme-accent);
+  --prod-mint: var(--theme-icon-bg);
+  --prod-soft: transparent;
+  --prod-white: var(--glass-fill);
+  --prod-gold: var(--theme-accent);
+  --prod-card-border: var(--glass-border);
+  --prod-card-hover: var(--theme-hover-surface);
+  --prod-card-hover-border: var(--glass-hover-border);
+  --prod-card-shadow: var(--glass-shadow);
+  --prod-card-hover-shadow: var(--glass-shadow-hover);
+  --prod-focus: var(--theme-focus);
+  background: rgba(6, 40, 28, 0.10);
+}
+
+.leeward-app .trending-product-card.glass {
+  border-radius: var(--inner-radius);
+  --glass-hover-border: rgba(5, 150, 105, 0.55);
+  --glass-shadow-hover: 0 14px 32px rgba(5, 150, 105, 0.20);
+  --prod-card-hover-name: #065F46;
+  --prod-explore-color: #065F46;
+  transition: transform 0.3s ease-out, border-color 0.3s ease-out, box-shadow 0.3s ease-out;
+}
+
+[data-theme="dark"] .leeward-app .trending-product-card.glass {
+  --prod-card-hover-name: #E3F4EA;
+  --prod-explore-color: #E3F4EA;
+}
+
+.leeward-app .trending-products-section .trending-product-card.glass:hover,
+.leeward-app .trending-products-section .trending-product-card.glass:focus-visible {
+  transform: translateY(-6px);
+  border-color: var(--glass-hover-border);
+  background-color: var(--glass-fill);
+  box-shadow: var(--glass-shadow-hover);
+}
+
+.leeward-app .trending-products-section .trending-product-card.glass:hover .trending-product-image,
+.leeward-app .trending-products-section .trending-product-card.glass:focus-visible .trending-product-image {
+  transform: scale(1.08);
+}
+
+.leeward-app .trending-products-section .trending-product-card.glass:hover .trending-product-name,
+.leeward-app .trending-products-section .trending-product-card.glass:focus-visible .trending-product-name {
+  color: var(--prod-card-hover-name);
+}
+
+.leeward-app .trending-products-section .trending-product-card.glass:hover .trending-product-explore,
+.leeward-app .trending-products-section .trending-product-card.glass:focus-visible .trending-product-explore {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.leeward-app .trending-product-visual--icon {
+  border: 0;
+  border-radius: 50%;
+  background-color: #FFFFFF;
+  color: #065F46;
+}
+
+.leeward-app .project-card.glass,
+.leeward-app .faq-item.glass,
+.leeward-app .contact-inline-card.glass,
+.leeward-app .contact-modal.glass {
+  border-radius: var(--panel-radius);
+}
+
+.leeward-app .contact-modal.glass:hover {
+  border-color: var(--glass-border);
+  box-shadow: var(--glass-shadow), var(--glass-highlight);
+  transform: none;
+}
+
+.leeward-app .project-card:hover,
+.leeward-app .projects-section .project-card:hover {
+  border-color: var(--glass-hover-border);
+  box-shadow: var(--glass-shadow-hover), var(--glass-highlight);
+  transform: translateY(-3px);
+}
+
+.leeward-app .project-card__badge {
+  border-color: transparent;
+  border-radius: var(--pill-radius);
+  background-color: var(--status-amber-fill);
+  color: var(--status-amber);
+}
+
+.leeward-app .project-card__badge--solar {
+  border-color: var(--status-amber-border);
+  background-color: var(--status-amber-fill);
+  color: var(--status-amber);
+}
+
+.leeward-app .project-card__badge--wind {
+  border-color: var(--status-sky-border);
+  background-color: var(--status-sky-fill);
+  color: var(--status-sky);
+}
+
+.leeward-app .project-card__badge--hybrid {
+  border-color: var(--status-green-border);
+  background-color: var(--status-green-fill);
+  color: var(--status-green);
+}
+
+.leeward-app .faq-section .faq-item:hover,
+.leeward-app .faq-section .faq-item:hover:not(.faq-item--open) {
+  border-color: var(--glass-hover-border);
+  background-color: var(--glass-fill);
+  box-shadow: var(--glass-shadow-hover), var(--glass-highlight);
+  transform: translateY(-3px);
+}
+
+.leeward-app .faq-section .faq-item--open {
+  border-color: var(--glass-hover-border);
+  background-color: var(--glass-fill);
+  background-image: none;
+}
+
+.leeward-app .faq-section .faq-item--open:hover {
+  transform: translateY(-3px);
+}
+
+.leeward-app .contact-inline-meta > div.glass--inner {
+  border-color: var(--glass-border);
+}
+
+.leeward-app .hero-ui .hero-news-card.glass {
+  border-radius: var(--panel-radius);
+  background-color: var(--glass-fill);
+  box-shadow: var(--glass-shadow), var(--glass-highlight);
+}
+
+.leeward-app .hero-ui .hero-news-card.glass:hover {
+  border-color: var(--glass-hover-border);
+  box-shadow: var(--glass-shadow-hover), var(--glass-highlight);
+  transform: translate3d(0, calc(var(--hero-ui-y, 0px) - 3px), 0);
+}
+
+.leeward-app .hero-product-card.glass {
+  border-radius: var(--panel-radius);
+}
+
+.leeward-app .navbar {
+  top: 14px;
+  left: 14px;
+  width: calc(100% - 28px);
+}
+
+.leeward-app .navbar__pill.glass {
+  border-radius: var(--pill-radius);
+  border-bottom: 1px solid var(--glass-border);
+  background-color: var(--glass-fill);
+  box-shadow: var(--glass-shadow), var(--glass-highlight);
+}
+
+.leeward-app .navbar--scrolled .navbar__pill.glass {
+  background-color: var(--glass-fill);
+  border-bottom-color: var(--glass-border);
+}
+
+.leeward-app .navbar__link:hover {
+  color: var(--theme-nav-text);
+}
+
+.leeward-app .navbar__item--open > .navbar__link {
+  padding-inline: 10px;
+  border-radius: var(--pill-radius);
+  background-color: var(--theme-action);
+  color: var(--theme-action-text);
+}
+
+.leeward-app .navbar__item--open > .navbar__link::after {
+  display: none;
+}
+
+.leeward-app .navbar__dropdown.glass,
+.leeward-app .navbar__search-panel.glass,
+.leeward-app .navbar__mobile-drawer.glass {
+  border-radius: var(--panel-radius);
+  background-color: var(--glass-fill);
+  box-shadow: var(--glass-shadow), var(--glass-highlight);
+}
+
+.leeward-app .navbar__search-input-wrap.glass--inner {
+  border-radius: var(--inner-radius);
+  background-color: var(--glass-inner-fill);
+}
+
+.leeward-app .navbar__search-input {
+  color: var(--theme-nav-text);
+}
+
+.leeward-app .navbar__search-input::placeholder {
+  color: var(--theme-small-text);
+}
+
+.leeward-app .btn-primary-lime,
+.leeward-app .navbar__cta,
+.leeward-app .navbar__mobile-cta,
+.leeward-app .final-cta-btn {
+  border-radius: var(--pill-radius);
+  background-color: var(--theme-action);
+  color: var(--theme-action-text);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+.leeward-app .btn-primary-lime:hover,
+.leeward-app .navbar__cta:hover,
+.leeward-app .navbar__mobile-cta:hover,
+.leeward-app .final-cta-btn:hover {
+  border-color: var(--theme-action);
+  background-color: var(--theme-action-hover);
+  box-shadow: var(--lime-glow);
+}
+
+.leeward-app .btn-glass-secondary {
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: var(--pill-radius);
+  background-color: transparent;
+  color: var(--theme-heading);
+  box-shadow: none;
+}
+
+.leeward-app .btn-glass-secondary:hover {
+  border-color: var(--lime-accent);
+  background-color: transparent;
+  color: var(--theme-heading);
+  box-shadow: none;
+}
+
+.leeward-app .projects-filters.glass {
+  border-radius: var(--pill-radius);
+  background-color: var(--glass-fill);
+}
+
+.leeward-app .projects-filter-btn--active {
+  border-radius: var(--pill-radius);
+  background-color: var(--theme-action);
+  color: var(--theme-action-text);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+.leeward-app .projects-filter-btn:not(.projects-filter-btn--active) {
+  border: 1px solid var(--glass-border);
+  border-radius: var(--pill-radius);
+  background-color: var(--glass-inner-fill);
+  color: var(--theme-filter-text);
+}
+
+.leeward-app .projects-filter-btn:not(.projects-filter-btn--active):hover {
+  background-color: var(--theme-hover-surface);
+  color: var(--theme-heading);
+}
+
+.leeward-app .solutions-kicker,
+.leeward-app .final-cta-pill {
+  border-radius: var(--pill-radius);
+  background-color: var(--theme-pill-bg);
+  border-color: var(--theme-pill-border);
+  color: var(--theme-pill-text);
+}
+
+.leeward-app .navbar__logo-mark,
+.leeward-app .navbar__search-btn,
+.leeward-app .navbar__theme-btn,
+.leeward-app .navbar__menu-btn,
+.leeward-app .navbar__mobile-theme-btn {
+  background-color: var(--theme-icon-bg);
+  border-color: var(--theme-icon-border);
+}
+
+.leeward-app .navbar__search-btn:hover,
+.leeward-app .navbar__search-btn--active,
+.leeward-app .navbar__theme-btn:hover,
+.leeward-app .navbar__menu-btn:hover {
+  border-color: var(--glass-hover-border);
+  background-color: var(--theme-hover-surface);
+  color: var(--theme-heading);
+}
+
+.leeward-app .navbar__mobile-link,
+.leeward-app .navbar__mobile-sublink {
+  color: var(--theme-small-text);
+}
+
+.leeward-app .navbar__mobile-link--active {
+  border-radius: var(--pill-radius);
+  background-color: var(--theme-action);
+  color: var(--theme-action-text);
+}
+
+.leeward-app .footer-link:hover {
+  color: var(--theme-accent-text);
+}
+
+.leeward-app .contact-inline-meta span,
+.leeward-app .contact-modal__success,
+.leeward-app .hero-news__date,
+.leeward-app .hero-news__headline,
+.leeward-app .hero-news__meta,
+.leeward-app .contact-inline-copy,
+.leeward-app .footer-brand-sub,
+.leeward-app .footer-copy,
+.leeward-app .footer-link,
+.leeward-app .navbar__dropdown-desc {
+  color: var(--theme-small-text);
+}
+
+.leeward-app .contact-modal__input {
+  border-radius: var(--inner-radius);
+  background-color: var(--glass-inner-fill);
+  color: var(--theme-heading);
+}
+
+.leeward-app .contact-modal__input::placeholder {
+  color: var(--theme-small-text);
+}
+
+.leeward-app .contact-modal__input:focus-visible {
+  border-color: var(--theme-focus);
+}
+
+.leeward-app .contact-modal__close {
+  border-radius: var(--inner-radius);
+  background-color: var(--theme-control-surface);
+}
+
+.leeward-app .contact-modal__success {
+  border-color: var(--theme-icon-border);
+  border-radius: var(--inner-radius);
+  background-color: var(--theme-icon-bg);
+}
+
+.leeward-app .site-footer {
+  background-color: transparent;
+}
+
+.leeward-app .back-to-top__button {
+  border-color: var(--glass-border);
+  background-color: var(--glass-fill);
+  color: var(--theme-heading);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+}
+
+.leeward-app :where(button, a, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--theme-focus);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 1px var(--theme-focus-contrast);
+}
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  :root {
+    --glass-fill: var(--glass-fallback);
+    --glass-inner-fill: var(--glass-fallback);
+    --glass-blur: none;
+  }
+
+  .leeward-app .glass,
+  .leeward-app .navbar__pill.glass,
+  .leeward-app .navbar__dropdown.glass,
+  .leeward-app .navbar__search-panel.glass,
+  .leeward-app .navbar__mobile-drawer.glass,
+  .leeward-app .glass.glass--inner,
+  .leeward-app .contact-modal__input {
+    background-color: var(--glass-fallback);
+  }
+}
+
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
+  :root {
+    --glass-fill: var(--glass-fallback);
+    --glass-inner-fill: var(--glass-fallback);
+    --glass-blur: none;
+  }
+
+  .leeward-app .glass,
+  .leeward-app .navbar__pill.glass,
+  .leeward-app .navbar__dropdown.glass,
+  .leeward-app .navbar__search-panel.glass,
+  .leeward-app .navbar__mobile-drawer.glass,
+  .leeward-app .glass.glass--inner,
+  .leeward-app .contact-modal__input {
+    background-color: var(--glass-fallback);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+
+  .leeward-app .back-to-top__button {
+    background-color: var(--glass-fallback);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .leeward-app .trending-products-section .trending-product-card.glass,
+  .leeward-app .trending-products-section .trending-product-card.glass .trending-product-image,
+  .leeward-app .trending-products-section .trending-product-card.glass .trending-product-name,
+  .leeward-app .trending-products-section .trending-product-card.glass .trending-product-explore {
+    transition: none;
+  }
+
+  .leeward-app .glossy-card.glass:not(.contact-modal):hover,
+  .leeward-app .trending-product-card.glass:hover,
+  .leeward-app .projects-section .project-card.glass:hover,
+  .leeward-app .faq-section .faq-item.glass:hover,
+  .leeward-app .faq-section .faq-item.glass:hover:not(.faq-item--open),
+  .leeward-app .hero-ui .hero-news-card.glass:hover {
+    transform: none;
+  }
+
+  .leeward-app .trending-products-section .trending-product-card.glass:hover,
+  .leeward-app .trending-products-section .trending-product-card.glass:focus-visible,
+  .leeward-app .trending-products-section .trending-product-card.glass:hover .trending-product-image,
+  .leeward-app .trending-products-section .trending-product-card.glass:focus-visible .trending-product-image,
+  .leeward-app .trending-products-section .trending-product-card.glass:hover .trending-product-explore,
+  .leeward-app .trending-products-section .trending-product-card.glass:focus-visible .trending-product-explore {
+    transform: none;
+  }
+}
